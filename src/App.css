@@ -1,0 +1,27 @@
+/* App.css */
+
+.main-content {
+  flex: 1;
+  background-color: #141414; /* Dark cinematic background */
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  min-height: calc(100vh - 70px); /* Adjust for navbar height */
+}
+
+/* Optional scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1c1c1c;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #e50914; /* Netflix red */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #f40612;
+}

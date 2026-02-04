@@ -1,0 +1,60 @@
+/* Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4%;
+  background: rgba(20, 20, 20, 0.95);
+  backdrop-filter: blur(10px);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.8);
+  border-bottom: 1px solid rgba(229, 9, 20, 0.1);
+}
+
+/* Brand */
+.navbar-brand a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e50914; /* Netflix red */
+  text-decoration: none;
+}
+
+.navbar-brand a:hover {
+  color: #f40612;
+}
+
+/* Links */
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.navbar-links .nav-link {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  position: relative;
+}
+
+.navbar-links .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -3px;
+  left: 0;
+  background-color: #e50914;
+  transition: width 0.3s;
+}
+
+.navbar-links .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-links .nav-link:hover {
+  color: #e50914;
+}
